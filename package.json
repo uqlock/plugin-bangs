@@ -1,0 +1,22 @@
+{
+  "name": "@uqlock/plugin-bangs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Search a site straight from the address bar",
+  "license": "MIT OR Apache-2.0",
+  "repository": "github:uqlock/plugin-bangs",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check": "tsc",
+    "test": "node --test test/",
+    "build": "devkit build ."
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "@uqlock/widgets": "0.1.0",
+    "typescript": "7.0.2"
+  }
+}

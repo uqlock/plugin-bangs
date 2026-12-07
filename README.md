@@ -7,11 +7,14 @@ Type a bang and your search, and the site's own search opens: no search engine i
 
 | You type | You get |
 |---|---|
-| `bang w berlin` | Wikipedia's article search for "berlin" |
-| `bang gh tauri` | GitHub repositories matching "tauri" |
-| `bang yt` | YouTube's home page |
-| `bang maps madrid` | Google Maps |
-| `bang aur paru` | The Arch User Repository |
+| `!w berlin` | Wikipedia's article search for "berlin" |
+| `!gh tauri` | GitHub repositories matching "tauri" |
+| `!yt` | YouTube's home page |
+| `!maps madrid` | Google Maps |
+| `!aur paru` | The Arch User Repository |
+
+The keyword works too: `bang w berlin` is `!w berlin`. Typing `!` straight away needs a
+browser with address-bar prefixes; older ones offer only the keyword.
 
 More than 130 bangs are built in: search engines, Wikipedia in several languages,
 dictionaries (RAE, WordReference, Merriam-Webster), maps and travel, video and music,
@@ -34,8 +37,8 @@ the Wikipedia language that `w` searches.
 ## Privacy
 
 - The plugin asks for one permission, `omnibox.keyword`: it sees only what you type
-  after its keyword, never anything else you type in the address bar, and nothing
-  from private tabs.
+  after `!` or its keyword, never anything else you type in the address bar, and
+  nothing from private tabs.
 - It has no network access. Nothing is sent anywhere until you choose a row, and then
   only the site you chose receives your search.
 

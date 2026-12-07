@@ -31,9 +31,10 @@ onOmniboxInput(({ input, text }) => {
 
 async function answer(input: number, text: string): Promise<void> {
   await load();
-  // The keyword mode delivers the text after the keyword: `bang w berlin` is `!w berlin`.
+  // Prefix mode delivers the text after the `!`, keyword mode the text after `bang`:
+  // `!w berlin` and `bang w berlin` both arrive as `w berlin`.
   const typed = text.trimStart().startsWith("!") ? text : `!${text.trimStart()}`;
-  const rows = bangRows(typed, options).map((r) => ({ title: r.title, detail: r.detail, url: r.url }));
+  const rows = bangRows(typed, options).map((r) => ({ title: r.title, detail: r.detail, url: r.url, score: r.score }));
   await suggest(input, rows);
 }
 

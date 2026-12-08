@@ -1,0 +1,15 @@
+# The cover and screenshots of com.uqlock.bangs in the marketplace: crops of the browser's
+# own screen with the plugin at work (marketmaker media set, or add --media).
+cover = "cover.webp"
+
+[[screenshots]]
+file = "screenshots/1.webp"
+caption = "!w berlin: every bang that starts with w, before anything is sent"
+
+[[screenshots]]
+file = "screenshots/2.webp"
+caption = "!gh nyzuri searches GitHub once you choose it"
+
+[[screenshots]]
+file = "screenshots/3.webp"
+caption = "Wikipedia's language and bangs of your own, in Settings"
